@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html translate="no">
+    
+<head>
+<title>yariga tv</title>
+<link href="favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+
+<meta http-equiv='refresh' content="2500" >    
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8" />
+
+<meta name="author" content="yariga tv" />
+<meta property="og:url" content="/?1" />
+<meta property="og:title" content="بـۆ بـینینی یاریه‌كـان به‌ شـێـوه‌ی ڕاسـتـه‌وخـۆ ئـێره‌ كـلیك بـكه‌" />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="/rast.jpg" />
+<meta name="image" content="/rast.jpg" />
+<meta name="generator" content="yariga tv" />
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="yariga tv">
+<meta name="twitter:title" content="بـۆ بـینینی یاریه‌كـان به‌ شـێـوه‌ی ڕاسـتـه‌وخـۆ ئـێره‌ كـلیك بـكه‌">
+<meta name="twitter:image" content="/rast.jpg">
+
+
+<script type="text/javascript" src="/clappr4.min.js"></script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138436114-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138436114-1');
+</script>
+
+<style>
+
+@import url(//fonts.googleapis.com/earlyaccess/notosanskufiarabic.css);
+
+body {
+    background:#000;
+    font-family: 'Noto Sans Kufi Arabic', sans-serif !important;
+    outline: 0px;
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+#sarata a{
+    line-height: 60px;
+}
+
+#q2{
+    margin: 0 0 0 0;
+}
+
+[data-player] {
+    max-width:1024px;
+    max-height:576px;
+}
+
+
+.player-poster[data-poster] .play-wrapper[data-poster] {
+width: fit-content !important;
+    border: 4px #fff solid;
+    border-radius: 50%;
+    padding: 20px 10px 20px 35px;
+}
+
+.xshta{
+    width: 80%;
+    float: right;
+}
+
+.list{
+    width: 19.8%;
+    float: left;
+    border-left:1px #888 solid;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    position: fixed;
+}
+
+ul{
+    margin:0px;
+    padding:0px;
+}
+
+li{
+    display: block;
+}
+
+li a {
+    text-align: right;
+    line-height: 70px;
+    font-size: 18px;
+    color: #fff;
+    display: block;
+    border-bottom: 1px solid #888;
+    padding-right: 10px;
+    
+}
+
+
+li a:hover {
+    background: linear-gradient(to bottom, #06649f 0%, #333 100%);
+    color: #fff;
+}
+
+
+.gshti{
+    width:70%;
+}
+    
+.hamu{
+    border: 2px solid #555;
+    margin-bottom: 16px;
+    border-radius: 16px;
+    display: flex;
+    background: linear-gradient(to bottom, #06649f 0%, #333 100%);
+}  
+    
+    
+.hamu:hover{
+   background: linear-gradient(to top, #06649f 0%, #333 100%);
+}    
+    
+.rast{
+    width: 35%;
+    float: right;
+    }
+    
+.nawarast{
+    width: 30%;
+    float: right;
+    color: #333;
+    background: #fff;
+    padding: 0 10px 4px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.chap{
+    width: 35%;
+    float: right;
+}
+
+img{
+    height: 65px;
+    padding: 3px 0px 0px 0px;
+}
+
+.sarder1,.sarder2{
+    color: #fff;
+    font-size: 17px;
+    padding: 0px 0px 3px 0px;
+}
+
+.wena1,.wena2{
+    height: 67px;
+}
+
+
+.zhmara {
+    background: linear-gradient(to bottom, #06649f 0%, #3a3545 100%);
+    float: left;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 900;
+    color: #fff;
+    margin: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+
+
+
+li.active a{
+ background: linear-gradient(to bottom, #06649f 0%, #333 100%) !important;
+    color: #fff !important;
+}
+
+.waxt{
+    font-weight: bold;
+}
+
+
+.dast{
+    background:#fff;
+    color: #333;
+    font-size:16px;
+}
+
+.rastawxo{
+    background: red;
+    color:#fff;
+    padding: 0px 20px 0px 20px;
+    font-size:17px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.kotay{
+    background:#ddd;
+    color:#333;
+    padding: 0px 10px 0px 10px;
+    font-size:14px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.kam{
+    background:green;
+    color:#fff;
+    padding: 0px 10px 0px 10px;
+    font-size:13px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.sharawa{
+    display:none;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; 
+}
+
+
+.responsive-iframe {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+.responsive-iframe2 {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 5px;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+.scroll {
+    overflow: auto;
+    position: absolute;
+    top: 0px;
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+}
+
+
+.scroll::-webkit-scrollbar {
+    width: 12px;
+    background-color: #ccc;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+    border-radius: 12px;
+    -webkit-box-shadow: inset 0 0 12px rgb(0 0 0 / 30%);
+    background-color: #96979c;
+}
+
+P{
+    margin:30px 0px 0px 0px;
+    color:#fff;
+    text-align:center;
+}
+
+
+.clappr-watermark[data-watermark-bottom-right]{
+    width: 100% !important;
+    height: 100% !important;
+    bottom: 0px !important;
+    top: 0px !important;
+    right: 0px !important;
+    left: 0px !important;
+    max-height: 100% !important;
+    max-width: 100% !important;
+}
+
+.clappr-watermark[data-watermark] img {
+ width: 100% !important;
+    height: 100% !important;
+    position: absolute !important;
+    right: 0 !important;
+    left: 0 !important;
+    top: 0 !important;
+    max-width: 100% !important;
+    max-height: 100% !important;   
+}
+
+@media (max-width: 980px) {
+    
+#sarata a{
+    text-align: center;
+    line-height: 45px;
+    background: #fff;
+    color: #333;
+    margin: 10px;
+    border-radius: 10px;
+    border-bottom: 1px solid #888;
+    background: linear-gradient(to bottom, #06649f 0%, #333 100%) !important;
+    color: #fff !important;
+    
+}
+
+
+.player-poster[data-poster] .play-wrapper[data-poster] {
+    width: fit-content !important;
+    border: 2px #ccc solid;
+    border-radius: 25%;
+    padding: 4px 4px 4px 15px;
+}
+
+
+#q2{
+    margin:0px;
+}
+
+p{
+    display:none;
+}
+
+li a{
+    line-height: 60px;
+}
+
+.zhmara{
+    margin-top: 10px;
+}
+
+.gshti{
+    width:97%;
+}
+ 
+.xshta{
+    width: 100%;
+    float: none;
+    overflow: unset;
+    position: relative;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+.list{
+    width: 100%;
+    float: none;
+    position: relative;
+    
+}
+
+#q1 .responsive-iframe{
+    position: relative;
+}
+
+#q1 .responsive-iframe2{
+    position: relative;
+}
+   
+.container {
+    padding-top: 8px;
+}
+
+#q2{
+    padding-top: 0px;
+    padding-top: 56.25%;
+}
+
+.sarder1, .sarder2{
+    font-size:12px;
+    padding: 0px 0px 0px 0px;
+}
+
+.wena1, .wena2 {
+    height: 50px;
+}
+
+img {
+    height: 50px;
+    padding: 1px 0px 0px 0px;
+}
+
+.hamu{
+    margin-bottom: 10px;
+}
+
+.kotay,.dast,.kam{
+    font-size:11px;
+}
+
+.rastawxo{
+    font-size:15px;
+}
+
+.nawarast{
+    font-size:21px;
+}
+
+ul {
+    margin: 3px;
+}
+
+}
+
+</style>
+</head>
+
+
+
+<body dir="rtl">
+    
+ 
+    
+    <div class="xshta play scroll"> 
+    
+    <center>
+        
+    <div id ="q1" class=" ">  
+    <div class="responsive-iframe zor"> 
+    <div class="gshti">
+        
+                </div>
+    </div>
+    </div>
+    
+
+    <div id ="q2" class="container"> 
+    
+    
+    <div class="taybat">
+        
+    <div class="responsive-iframe" id="player">
+    
+    
+
+<script>
+  var year = '0000';
+  const script1 = document.createElement('script');
+  script1.src = 'https://www.basnews.net/aa/player3.7.js?v=' + Date.now() + year;
+  script1.type = 'text/javascript';
+  document.getElementById('player').appendChild(script1);
+
+  const script2 = document.createElement('script');
+  script2.src = 'https://www.basnews.net/bb/player3.7.js?v=' + Date.now() + year;
+  script2.type = 'text/javascript';
+  document.getElementById('player').appendChild(script2);
+  
+  const script3 = document.createElement('script');
+  script3.src = 'https://www.basnews.net/cc/player3.7.js?v=' + Date.now() + year;
+  script3.type = 'text/javascript';
+  document.getElementById('player').appendChild(script3);
+  
+  const script4 = document.createElement('script');
+  script4.src = 'https://www.basnews.net/zz1/player3.7.js?v=' + Date.now() + year;
+  script4.type = 'text/javascript';
+  document.getElementById('player').appendChild(script4);
+  
+  const script5 = document.createElement('script');
+  script5.src = 'https://www.basnews.net/zz2/player3.7.js?v=' + Date.now() + year;
+  script5.type = 'text/javascript';
+  document.getElementById('player').appendChild(script5);
+</script>
+
+
+    </div>
+    </div>
+    </div>
+
+    </center>
+    
+    </div>
+    
+    
+    
+<div class="list">
+<ul id="myUL" class="">
+<li id="sarata" class="btn " ><a href="/"> <span style="font-size:30px"> ⌂ </span> خشته‌ی یاریه‌كان </a> </li>
+<li id="0" class="btn " ><a href="?0"> <font id="des"> دهۆك سپۆرت </font> <span class="zhmara"> HD </span> </a></li>
+<li id="1" class="btn " ><a href="?1"> <font id="des"> 1- كه‌ناڵی یه‌كه‌م </font> <span class="zhmara"> 1HD </span> </a></li>
+<li id="2" class="btn " ><a href="?2"> <font id="des"> 2- كه‌ناڵی دووه‌م </font> <span class="zhmara"> 2HD </span> </a></li>
+<li id="3" class="btn " ><a href="?3"> <font id="des"> 3- كه‌ناڵی سێیه‌م </font> <span class="zhmara"> 3HD </span> </a></li>
+<li id="4" class="btn " ><a href="?4"> <font id="des"> 4- كه‌ناڵی چواره‌م </font> <span class="zhmara"> 4HD </span> </a></li>
+<li id="5" class="btn " ><a href="?5"> <font id="des"> 5- كه‌ناڵی پێنجه‌م </font> <span class="zhmara"> 5HD </span> </a></li>
+<li id="6" class="btn " ><a href="?6"> <font id="des"> 6- كه‌ناڵی شه‌شه‌م </font> <span class="zhmara"> 6HD </span> </a></li>
+<li id="7" class="btn " ><a href="?7"> <font id="des"> 7- كه‌ناڵی حه‌وته‌م </font> <span class="zhmara"> 7HD </span> </a></li>
+<li id="8" class="btn " ><a href="?8"> <font id="des"> 8- كه‌ناڵی هه‌شته‌م </font> <span class="zhmara"> 8HD </span> </a></li>
+</ul>
+    <p>
+        Copyright ©2026 All rights reserved
+    </p>    
+    </div>
+   
+
+
+<script>
+    var shewa = window.location.search;
+
+	str = shewa;
+
+	puxt = str.slice(1,2);
+
+    if(puxt == ''){
+    document.getElementById('sarata').className += " active";
+    document.getElementById('q2').className = "sharawa";
+    }
+    else{
+    document.getElementById(puxt).className += " active";
+    document.getElementById('q1').className = "sharawa";
+    }	 
+</script>
+
+
+<script>
+
+const d = Date.now();
+let waxt = d.toString();
+
+esta = waxt.slice(0,10);
+
+for (var i = 1; i <= 12; i++) {
+
+var yakam = "d" +i;
+var dwam = "c" +i;
+katzhmer = document.getElementById(yakam).getAttribute('data-value');
+ kotay = Number(katzhmer) + 7400;
+ kam = Number(katzhmer) - 1800;
+
+if(esta < katzhmer){
+    
+    if(kam > esta){
+     document.getElementById(dwam).innerHTML = "ده‌ستی پێنه‌كردوه‌";
+     document.getElementById(dwam).className += " dast";
+    }else{
+    document.getElementById(dwam).innerHTML = "پاش كه‌مێكی تر ";
+     document.getElementById(dwam).className += " kam";
+    }
+}
+
+if(esta >= katzhmer){
+    
+    if(kotay > esta){
+    document.getElementById(dwam).innerHTML = "Live";
+    document.getElementById(dwam).className += " rastawxo";
+    }else{
+    document.getElementById(dwam).innerHTML = "كۆتایی هات";
+    document.getElementById(dwam).className += " kotay";
+    }
+}
+
+}          
+    
+</script>
+
+
+
+<script>
+function scheduleReload() {
+    const now = new Date();
+
+    // Next top of the hour at XX:00:10
+    const next = new Date(now);
+    next.setMinutes(0);
+    next.setSeconds(10);
+    next.setMilliseconds(0);
+
+    // If we've already passed this hour's :00:10, go to next hour
+    if (now >= next) {
+        next.setHours(next.getHours() + 1);
+    }
+
+    const delay = next - now;
+
+    setTimeout(() => {
+        window.location.reload();
+
+        // After first sync, repeat every hour
+        setInterval(() => {
+            window.location.reload();
+        }, 60 * 60 * 1000);
+
+    }, delay);
+}
+
+scheduleReload();
+
+</script>
+</body>
